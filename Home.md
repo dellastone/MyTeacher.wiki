@@ -15,14 +15,14 @@ Il progetto MyTeacher ha come obiettivo la realizzazione di un’applicazione we
 * Heroku
 
 ## Sezione generale
-###Organizzazione repository
+### Organizzazione repository
 
-###Strategia di Branching
+### Strategia di Branching
 
-###Product backlog
+### Product backlog
 https://docs.google.com/document/d/1zAQUU-qoD3C6EOHP7mcphtL7RXJWkPFzi8Yx1GWHFhQ/edit
 
-###Definizione di "Done"
+### Definizione di "Done"
 
 ## Sezione Sprint #1
 
