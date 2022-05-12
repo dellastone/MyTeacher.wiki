@@ -1,6 +1,6 @@
 # Welcome to the MyTeacher wiki!
 
-##Sezione Introduttiva
+## Sezione Introduttiva
 ### Team members:
 * Nicola Casagrande nicola.casagrande@studenti.unitn.it nicolacasagrande-unitn
 * Daniele Della Pietra daniele.dellapietra@studenti.unitn.it dellastone
