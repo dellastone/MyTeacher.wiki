@@ -25,5 +25,15 @@ https://docs.google.com/document/d/1zAQUU-qoD3C6EOHP7mcphtL7RXJWkPFzi8Yx1GWHFhQ/
 
 ### Definizione di "Done"
 
+* il codice è adeguatamente documentato 
+* il codice compila senza dare errori
+* l’applicazione è stata testata in versioni recenti dei tre browser più utilizzati: Chrome, Safari e Mozilla Firefox
+* l’applicazione è utilizzabile attraverso una pagina web che non presenta elementi non funzionanti
+* sono stati scritti dei casi di test ed il codice è stato testato eseguendo tutti i casi di test
+* il codice è stato revisionato e testato anche da un altro membro del gruppo
+* l’applicazione funziona come atteso dall’utente eseguendo le funzioni previste dalla user story come indicato nella how to demo
+* è stato eseguito il commit del codice e il merge con il branch master
+
+
 ## Sezione Sprint #1
 
