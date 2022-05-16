@@ -11,7 +11,7 @@ Il progetto MyTeacher ha come obiettivo la realizzazione di un’applicazione we
 
 ### Links:
 * Github repository: https://github.com/dellastone/MyTeacher
-* Apiray
+* Apiray: https://myteacher.docs.apiary.io
 * Heroku
 
 ## Sezione generale
