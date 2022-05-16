@@ -32,8 +32,12 @@ https://docs.google.com/document/d/1zAQUU-qoD3C6EOHP7mcphtL7RXJWkPFzi8Yx1GWHFhQ/
 * sono stati scritti dei casi di test ed il codice è stato testato eseguendo tutti i casi di test
 * il codice è stato revisionato e testato anche da un altro membro del gruppo
 * l’applicazione funziona come atteso dall’utente eseguendo le funzioni previste dalla user story come indicato nella how to demo
-* è stato eseguito il commit del codice e il merge con il branch master
+* è stato eseguito il commit del codice e il merge con il branch develop
 
 
 ## Sezione Sprint #1
+
+### Goal
+
+
 
