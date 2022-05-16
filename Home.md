@@ -38,6 +38,8 @@ https://docs.google.com/document/d/1zAQUU-qoD3C6EOHP7mcphtL7RXJWkPFzi8Yx1GWHFhQ/
 ## Sezione Sprint #1
 
 ### Goal
+Il nostro obiettivo per questo sprint è quello di avere un’applicazione web che permetta ad un utente di registrarsi, di effettuare il login all’applicazione e di ricercare un insegnante per delle ripetizioni.
+
 
 
 
