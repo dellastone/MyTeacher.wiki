@@ -40,6 +40,16 @@ https://docs.google.com/document/d/1zAQUU-qoD3C6EOHP7mcphtL7RXJWkPFzi8Yx1GWHFhQ/
 ### Goal
 Il nostro obiettivo per questo sprint è quello di avere un’applicazione web che permetta ad un utente di registrarsi, di effettuare il login all’applicazione e di ricercare un insegnante per delle ripetizioni in modo da poter poi prenotare una lezione con l'insegnante scelto.
 
+### Sprint Planning
+Sprint Backlog: https://docs.google.com/spreadsheets/d/1VvESNaH9IBZ9t54knjPB77RqtmLxUkAyMlyd6kZjGk8/edit?usp=sharing
+
+### Test cases
+
+### Sprint Review
+
+### Product Backlog Refinement
+
+### Sprint Retrospective
 
 
 
