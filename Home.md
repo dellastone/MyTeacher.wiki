@@ -44,6 +44,7 @@ Il nostro obiettivo per questo sprint è quello di avere un’applicazione web c
 Sprint Backlog: https://docs.google.com/spreadsheets/d/1VvESNaH9IBZ9t54knjPB77RqtmLxUkAyMlyd6kZjGk8/edit?usp=sharing
 
 ### Test cases
+https://docs.google.com/spreadsheets/d/1ptPem9vvzm-lYgE6CGLpBGJQeoNAWSUwaNixcy_4zsk/edit?usp=sharing
 
 ### Sprint Review
 
