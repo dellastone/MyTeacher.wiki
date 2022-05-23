@@ -16,6 +16,11 @@ Il progetto MyTeacher ha come obiettivo la realizzazione di un’applicazione we
 
 ## Sezione generale
 ### Organizzazione repository
+Il file index.js è il file che viene eseguito quando l’applicazione viene fatta partire, si occupa di connettere l’applicazione al database utilizzando l’URL specificato nel file .env. 
+All’interno della cartella static si trovano tutti i file relativi al front-end, all’interno si trova anche la cartella media che contiene tutte le immagini necessarie per l’applicazione.
+Nella cartella db_connection si trova la cartella models nella quale sono definiti i modelli di mongoose utilizzati dall’applicazione. In questa cartella si trova anche il file userData.js che si occupa della registrazione dell’utente tramite l’inserimento dei dati nel database e di restituire i dati utente dal database.
+Nella cartella app si trova il file app.js che inizializza gli endpoint per le API utilizzando express, i file relativi al login (authentication.js e tokenchecker.js) e alla prenotazione delle lezioni (booking.js e lections.js). Al suo interno si trova anche la cartella ricerca nella quale è presente il file ricerca.js relativo alla ricerca dei professori nel database.
+
 
 ### Strategia di Branching
 Gitflow Workflow
