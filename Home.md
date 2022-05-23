@@ -55,7 +55,6 @@ Alla fine del primo sprint l’applicazione funziona come previsto dal goal dell
 Abbiamo deciso di aggiungere alcune user stories:
 * Come utente voglio visualizzare il mio nome utente e la mia immagine nelle pagine dell’applicazione per sapere se sono loggato oppure no. 
 * Come utente vorrei poter visualizzare il mio profilo con tutti i dati che ho inserito al momento della registrazione o in successive modifiche.
-* Come utente vorrei poter visualizzare il profilo di altri utenti con tutte le informazioni necessarie per la prenotazione di una lezione e per poter comunicare con l’utente stesso.
 * Come studente voglio poter cancellare la prenotazione di una lezione nel caso in cui io non possa più partecipare per qualche motivo.
 * Come professore voglio poter cancellare una lezione che ho offerto nel caso in cui io non sia più disponibile per qualche motivo.
 
