@@ -41,16 +41,37 @@ https://docs.google.com/document/d/1zAQUU-qoD3C6EOHP7mcphtL7RXJWkPFzi8Yx1GWHFhQ/
 Il nostro obiettivo per questo sprint è quello di avere un’applicazione web che permetta ad un utente di registrarsi, di effettuare il login all’applicazione e di ricercare un insegnante per delle ripetizioni in modo da poter poi prenotare una lezione con l'insegnante scelto.
 
 ### Sprint Planning
+Durante lo sprint planning meeting abbiamo deciso lo sprint goal e valutato la disponibilità in termini di ore del team, la capacity decisa è stata di 81 ore. Utilizzando un focus factor del 70% abbiamo calcolato la velocity stimata per il primo sprint, il risultato è stato 57 ore. Abbiamo selezionato le user stories una alla volta partendo da quella con maggiore importanza seguendo l’approccio commitment-driven, le abbiamo poi suddivise in task e abbiamo stimato l’impegno in termini di ore richiesto da ogni task utilizzando il planning poker in modo da raggiungere un accordo tra tutti i membri del team. Come risultato abbiamo ottenuto uno sprint backlog con quattro user-stories: registrazione, login, ricerca professori e prenotazione delle lezioni.
+
 Sprint Backlog: https://docs.google.com/spreadsheets/d/1VvESNaH9IBZ9t54knjPB77RqtmLxUkAyMlyd6kZjGk8/edit?usp=sharing
 
 ### Test cases
 https://docs.google.com/spreadsheets/d/1ptPem9vvzm-lYgE6CGLpBGJQeoNAWSUwaNixcy_4zsk/edit?usp=sharing
 
 ### Sprint Review
+Alla fine del primo sprint l’applicazione funziona come previsto dal goal dello sprint. Un utente è in grado di registrarsi all’applicazione come studente o come professore, inserendo tutti i dati previsti dalle user stories. L’utente può ricercare un professore e prenotare una lezione in uno degli slot disponibili dal profilo del professore. Ci siamo però resi conto che l’inserimento delle lezioni nel database deve essere eseguito dal professore e per il momento ciò non è possibile, esse possono essere aggiunte solo manualmente nel database, sarà quindi necessario implementare questa funzione nel prossimo sprint.
 
 ### Product Backlog Refinement
+Abbiamo deciso di aggiungere alcune user stories:
+*Come utente voglio visualizzare il mio nome utente e la mia immagine nelle pagine dell’applicazione per sapere se sono loggato oppure no. 
+*Come utente vorrei poter visualizzare il mio profilo con tutti i dati che ho inserito al momento della registrazione o in successive modifiche.
+*Come utente vorrei poter visualizzare il profilo di altri utenti con tutte le informazioni necessarie per la prenotazione di una lezione e per poter comunicare con l’utente stesso.
+*Come studente voglio poter cancellare la prenotazione di una lezione nel caso in cui io non possa più partecipare per qualche motivo.
+*Come professore voglio poter cancellare una lezione che ho offerto nel caso in cui io non sia più disponibile per qualche motivo.
+
 
 ### Sprint Retrospective
+Durante lo sprint retrospective abbiamo discusso di ciò che è andato bene durante lo sprint e di ciò che invece non è andato molto bene.
+
+Cose che sono andate bene:
+*La comunicazione tra i membri del team e le decisioni prese si sono rivelate per la maggior parte corrette
+*Il software e l’hardware utilizzati si sono rivelati adatti all’applicazione da sviluppare, in particolare l’utilizzo di nodejs e del *linguaggio javascript hanno semplificato molto lo sviluppo del back end 
+*Alcune delle attività previste hanno richiesto meno tempo di quello stimato, in particolare la parte di documentazione delle API
+
+Cose che sono andate male:
+*Ci sono state delle difficoltà iniziali nell’utilizzo di nodejs e MongoDB poiché nessun membro del team li aveva mai utilizzati in precedenza, questo problema però non si ripeterà nel prossimo sprint 
+*Alcune attività come la registrazione dell’utente al database, la prenotazione delle lezioni e il design della user interface hanno richiesto più tempo del previsto
+*La prenotazione delle lezioni ha come prerequisito il fatto che il professore abbia la possibilità di specificare gli orari in cui è disponibile per dare delle lezioni 
 
 
 
