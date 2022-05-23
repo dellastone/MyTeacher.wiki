@@ -65,7 +65,7 @@ Durante lo sprint retrospective abbiamo discusso di ciò che è andato bene dura
 
 Cose che sono andate bene:
 * La comunicazione tra i membri del team e le decisioni prese si sono rivelate per la maggior parte corrette
-* Il software e l’hardware utilizzati si sono rivelati adatti all’applicazione da sviluppare, in particolare l’utilizzo di nodejs e del * linguaggio javascript hanno semplificato molto lo sviluppo del back end 
+* Il software e l’hardware utilizzati si sono rivelati adatti all’applicazione da sviluppare, in particolare l’utilizzo di nodejs e del linguaggio javascript hanno semplificato molto lo sviluppo del back end 
 * Alcune delle attività previste hanno richiesto meno tempo di quello stimato, in particolare la parte di documentazione delle API
 
 Cose che sono andate male:
