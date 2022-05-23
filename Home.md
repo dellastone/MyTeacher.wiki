@@ -3,7 +3,7 @@
 ## Sezione Introduttiva
 ### Team members:
 * Nicola Casagrande nicola.casagrande@studenti.unitn.it nicolacasagrande-unitn
-* Daniele Della Pietra daniele.dellapietra@studenti.unitn.it dellastone e Daniele Della Pietra (sono lo stesso account ma per un errore risultano separati)
+* Daniele Della Pietra daniele.dellapietra@studenti.unitn.it {dellastone e Daniele Della Pietra} (sono lo stesso account ma per un errore per alcuni commit risultano separati)
 * Lorenzo Antonio Riva lorenzoantonio.riva@studenti.unitn.it LorenzoUniTN
 
 ### Project Idea:
