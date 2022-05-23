@@ -53,25 +53,25 @@ Alla fine del primo sprint l’applicazione funziona come previsto dal goal dell
 
 ### Product Backlog Refinement
 Abbiamo deciso di aggiungere alcune user stories:
-*Come utente voglio visualizzare il mio nome utente e la mia immagine nelle pagine dell’applicazione per sapere se sono loggato oppure no. 
-*Come utente vorrei poter visualizzare il mio profilo con tutti i dati che ho inserito al momento della registrazione o in successive modifiche.
-*Come utente vorrei poter visualizzare il profilo di altri utenti con tutte le informazioni necessarie per la prenotazione di una lezione e per poter comunicare con l’utente stesso.
-*Come studente voglio poter cancellare la prenotazione di una lezione nel caso in cui io non possa più partecipare per qualche motivo.
-*Come professore voglio poter cancellare una lezione che ho offerto nel caso in cui io non sia più disponibile per qualche motivo.
+* Come utente voglio visualizzare il mio nome utente e la mia immagine nelle pagine dell’applicazione per sapere se sono loggato oppure no. 
+* Come utente vorrei poter visualizzare il mio profilo con tutti i dati che ho inserito al momento della registrazione o in successive modifiche.
+* Come utente vorrei poter visualizzare il profilo di altri utenti con tutte le informazioni necessarie per la prenotazione di una lezione e per poter comunicare con l’utente stesso.
+* Come studente voglio poter cancellare la prenotazione di una lezione nel caso in cui io non possa più partecipare per qualche motivo.
+* Come professore voglio poter cancellare una lezione che ho offerto nel caso in cui io non sia più disponibile per qualche motivo.
 
 
 ### Sprint Retrospective
 Durante lo sprint retrospective abbiamo discusso di ciò che è andato bene durante lo sprint e di ciò che invece non è andato molto bene.
 
 Cose che sono andate bene:
-*La comunicazione tra i membri del team e le decisioni prese si sono rivelate per la maggior parte corrette
-*Il software e l’hardware utilizzati si sono rivelati adatti all’applicazione da sviluppare, in particolare l’utilizzo di nodejs e del *linguaggio javascript hanno semplificato molto lo sviluppo del back end 
-*Alcune delle attività previste hanno richiesto meno tempo di quello stimato, in particolare la parte di documentazione delle API
+* La comunicazione tra i membri del team e le decisioni prese si sono rivelate per la maggior parte corrette
+* Il software e l’hardware utilizzati si sono rivelati adatti all’applicazione da sviluppare, in particolare l’utilizzo di nodejs e del * linguaggio javascript hanno semplificato molto lo sviluppo del back end 
+* Alcune delle attività previste hanno richiesto meno tempo di quello stimato, in particolare la parte di documentazione delle API
 
 Cose che sono andate male:
-*Ci sono state delle difficoltà iniziali nell’utilizzo di nodejs e MongoDB poiché nessun membro del team li aveva mai utilizzati in precedenza, questo problema però non si ripeterà nel prossimo sprint 
-*Alcune attività come la registrazione dell’utente al database, la prenotazione delle lezioni e il design della user interface hanno richiesto più tempo del previsto
-*La prenotazione delle lezioni ha come prerequisito il fatto che il professore abbia la possibilità di specificare gli orari in cui è disponibile per dare delle lezioni 
+* Ci sono state delle difficoltà iniziali nell’utilizzo di nodejs e MongoDB poiché nessun membro del team li aveva mai utilizzati in precedenza, questo problema però non si ripeterà nel prossimo sprint 
+* Alcune attività come la registrazione dell’utente al database, la prenotazione delle lezioni e il design della user interface hanno richiesto più tempo del previsto
+* La prenotazione delle lezioni ha come prerequisito il fatto che il professore abbia la possibilità di specificare gli orari in cui è disponibile per dare delle lezioni 
 
 
 
