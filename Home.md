@@ -77,5 +77,24 @@ Cose che sono andate male:
 * Alcune attività come la registrazione dell’utente al database, la prenotazione delle lezioni e il design della user interface hanno richiesto più tempo del previsto
 * La prenotazione delle lezioni ha come prerequisito il fatto che il professore abbia la possibilità di specificare gli orari in cui è disponibile per dare delle lezioni 
 
+## Sezione Sprint #2
 
+### Goal
 
+### Sprint Planning
+
+### Sprint Review
+
+### Product Backlog Refinement
+
+### Sprint Retrospective
+
+## Sezione finale
+
+### Diagramma infrastrutturale del deploy finale
+
+### CI/CD
+
+### Stack tecnologico utilizzato
+
+### Conclusioni
