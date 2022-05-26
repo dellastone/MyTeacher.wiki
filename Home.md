@@ -80,8 +80,18 @@ Cose che sono andate male:
 ## Sezione Sprint #2
 
 ### Goal
+Il nostro obiettivo per questo sprint è quello di migliorare la prenotazione delle lezioni implementata precedentemente dando la possibilità ai professori di selezionare gli orari in cui sono disponibili a dare delle lezioni. Vogliamo inoltre permettere a tutti gli utenti di visualizzare il proprio profilo e quello dei professori. Gli utenti potranno inoltre avere un conto in modo da tenere sotto controllo le loro transazioni nel sistema. Il conto può essere ricaricato tramite carta di credito e il denaro presente sul conto può essere utilizzato per pagare le lezioni.
 
 ### Sprint Planning
+
+Durante lo sprint planning meeting abbiamo deciso lo sprint goal e abbiamo valutato la capacity del team per questo secondo sprint, nello sprint precedente siamo quasi riusciti a mantenere la velocity ideale, per questo motivo abbiamo deciso di aumentare la velocity a 66. 
+Abbiamo deciso di rimuovere alcune user stories: ricevere pagamenti e visualizzare il calendario degli insegnanti che sono state integrate in altre user stories, rispettivamente pagare per le lezioni e prenotare una lezione. Le priorità di alcune user stories sono inoltre state cambiate poiché rappresentavano in realtà dei prerequisiti per altre user stories che erano state identificate come più importanti. 
+Abbiamo selezionato le user stories una alla volta partendo da quella con maggiore importanza seguendo l’approccio commitment-driven, le abbiamo poi suddivise in task e abbiamo stimato l’impegno in termini di ore richiesto da ogni task utilizzando il planning poker in modo da raggiungere un accordo tra tutti i membri del team. Abbiamo ottenuto uno sprint backlog composto da sette user stories: prenotare una lezione, visualizzare stato login, visualizzare profilo utente, modificare il proprio calendario, avere un conto legato all’account, ricaricare il proprio conto e pagare per le lezioni. Inoltre abbiamo inserito la fase di testing dell’applicazione e considerato anche il deploy finale. 
+
+Nota Pagamento: 
+In questo progetto non può essere implementato un reale pagamento per le lezioni, per questo motivo abbiamo deciso di implementare una simulazione del pagamento in cui l’utente inserisce un numero di carta di credito per ricaricare il proprio conto MyTeacher, ovviamente il denaro non viene realmente prelevato dalla carta ma viene aggiunto al conto dell’utente senza effettuare nessun controllo sull’effettiva validità della carta o sul denaro presente sulla carta. Successivamente i pagamenti effettuati dagli utenti avvengono normalmente utilizzando i propri conti MyTeacher.
+
+Sprint Backlog: https://docs.google.com/spreadsheets/d/1vC14XydFFsS8IuS8nudjRH_ur9W2KZQpoh2XanNecuw/edit?usp=sharing 
 
 ### Sprint Review
 
