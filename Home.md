@@ -93,6 +93,9 @@ In questo progetto non può essere implementato un reale pagamento per le lezion
 
 Sprint Backlog: https://docs.google.com/spreadsheets/d/1vC14XydFFsS8IuS8nudjRH_ur9W2KZQpoh2XanNecuw/edit?usp=sharing 
 
+### Test cases
+https://docs.google.com/spreadsheets/d/1ptPem9vvzm-lYgE6CGLpBGJQeoNAWSUwaNixcy_4zsk/edit?usp=sharing
+
 ### Sprint Review
 
 ### Product Backlog Refinement
