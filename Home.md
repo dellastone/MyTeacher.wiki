@@ -122,7 +122,7 @@ Cose che sono andate male:
 Il client può comunicare con il server effettuando delle richieste HTTP ( come GET, POST, DELETE) alle API da noi sviluppate.
 Le API, utilizzando NodeJs e librerie come ExpressJS e Mongoose, comunicano con il database (MongoDB), elaborano una risposta in formato JSON e la inviano alla UI. Quest'ultima invierà al client una pagina HTML.
 
-![DIAGRAMMA INFRASTRUTTURALE](https://github.com/dellastone/MyTeacher/blob/main/wiki_images/Blankdiagram.jpeg)
+![](https://github.com/dellastone/MyTeacher/blob/main/wiki_images/Blankdiagram.jpeg)
 
 ### CI/CD
 All'interno della repository Github abbiamo utilizzato una Github Action per fare in modo che ad ogni evento di "Push" all'interno del branch principale vengano eseguiti i test necessari a garantire l'affidabilità alla nostra Web App.
