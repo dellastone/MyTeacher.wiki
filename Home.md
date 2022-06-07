@@ -104,17 +104,19 @@ Tutti i test previsti a inizio sprint sono stati disegnati ed implementati, inol
 Durante questo sprint ci siamo resi conto di alcune funzioni mancanti all’interno dell’applicazione che potrebbero essere utili nel caso in cui un utente voglia cancellare la prenotazione di una lezione o nel caso in cui un professore voglia rimuovere una lezione una volta che essa è già stata prenotata, infatti è necessario che venga effettuato un rimborso nel caso in cui vi sia una rimozione di una lezione da parte di uno dei due utenti coinvolti.
 Inoltre abbiamo pensato che un utente possa anche voler cancellare il proprio account MyTeacher.
 Abbiamo quindi aggiunto le seguenti user stories:
-*Come studente voglio poter ricevere un rimborso nel caso in cui il professore decida di cancellare una lezione che avevo prenotato o nel caso in cui io abbia cancellato una prenotazione entro un determinato periodo.
-*Come utente voglio poter cancellare il mio account nel caso in cui io non abbia più intenzione di utilizzare il servizio MyTeacher, in questo modo tutti i miei dati verranno rimossi dall’applicazione.
+* Come studente voglio poter ricevere un rimborso nel caso in cui il professore decida di cancellare una lezione che avevo prenotato o nel caso in cui io abbia cancellato una prenotazione entro un determinato periodo.
+* Come utente voglio poter cancellare il mio account nel caso in cui io non abbia più intenzione di utilizzare il servizio MyTeacher, in questo modo tutti i miei dati verranno rimossi dall’applicazione.
 
 ### Sprint Retrospective
 Sprint Retrospective
 Durante lo sprint retrospective abbiamo discusso di ciò che è andato bene durante lo sprint e di ciò che invece non è andato molto bene.
+
 Cose che sono andate bene:
-*La comunicazione tra i membri del team e le decisioni prese si sono rivelate per la maggior parte corrette
-*Durante questo secondo sprint i membri del team avevano una conoscenza maggiore dello stack tecnologico utilizzato, di conseguenza la velocity è stata maggiore rispetto a quella del primo sprint e lo è stata più di quanto ci aspettavamo
+* La comunicazione tra i membri del team e le decisioni prese si sono rivelate per la maggior parte corrette
+* Durante questo secondo sprint i membri del team avevano una conoscenza maggiore dello stack tecnologico utilizzato, di conseguenza la velocity è stata maggiore rispetto a quella del primo sprint e lo è stata più di quanto ci aspettavamo
+
 Cose che sono andate male:
-*L’implementazione dei casi di test ha richiesto molto più tempo del previsto, questo a causa di alcuni problemi con le mocking functions di jest utilizzate per eseguire il mock dei metodi di mongoose e al numero dei casi di test necessari per la nostra applicazione
+* L’implementazione dei casi di test ha richiesto molto più tempo del previsto, questo a causa di alcuni problemi con le mocking functions di jest utilizzate per eseguire il mock dei metodi di mongoose e al numero dei casi di test necessari per la nostra applicazione
 
 ## Sezione finale
 
