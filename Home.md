@@ -97,17 +97,41 @@ Sprint Backlog: https://docs.google.com/spreadsheets/d/1vC14XydFFsS8IuS8nudjRH_u
 https://docs.google.com/spreadsheets/d/1ptPem9vvzm-lYgE6CGLpBGJQeoNAWSUwaNixcy_4zsk/edit?usp=sharing
 
 ### Sprint Review
+Alla fine del secondo sprint l’applicazione funziona come previsto dal goal dello sprint. Nel primo sprint erano stati riscontrati dei problemi in quanto un utente non poteva visualizzare il proprio stato di login oppure aggiungere una lezione al proprio calendario. Nello sprint due questi problemi sono stati risolti e ora un utente è in grado di visualizzare il proprio stato di login e di aggiungere una lezione al proprio calendario. Un utente può inoltre visualizzare i dati registrati nel proprio profilo e le lezioni da lui create (nel caso sia un professore). Per quanto riguarda il pagamento delle lezioni è stato aggiunto un conto MyTeacher per ogni utente ed ora gli utenti possono visualizzare il proprio saldo e ricaricare il proprio conto tramite carta di credito, possono inoltre effettuare dei pagamenti ad altri utenti tramite il proprio conto. 
+Tutti i test previsti a inizio sprint sono stati disegnati ed implementati, inoltre sono state implementate le GitHub Actions ed è stato effettuato il deploy dell’applicazione su Heroku.
 
 ### Product Backlog Refinement
+Durante questo sprint ci siamo resi conto di alcune funzioni mancanti all’interno dell’applicazione che potrebbero essere utili nel caso in cui un utente voglia cancellare la prenotazione di una lezione o nel caso in cui un professore voglia rimuovere una lezione una volta che essa è già stata prenotata, infatti è necessario che venga effettuato un rimborso nel caso in cui vi sia una rimozione di una lezione da parte di uno dei due utenti coinvolti.
+Inoltre abbiamo pensato che un utente possa anche voler cancellare il proprio account MyTeacher.
+Abbiamo quindi aggiunto le seguenti user stories:
+*Come studente voglio poter ricevere un rimborso nel caso in cui il professore decida di cancellare una lezione che avevo prenotato o nel caso in cui io abbia cancellato una prenotazione entro un determinato periodo.
+*Come utente voglio poter cancellare il mio account nel caso in cui io non abbia più intenzione di utilizzare il servizio MyTeacher, in questo modo tutti i miei dati verranno rimossi dall’applicazione.
 
 ### Sprint Retrospective
+Sprint Retrospective
+Durante lo sprint retrospective abbiamo discusso di ciò che è andato bene durante lo sprint e di ciò che invece non è andato molto bene.
+Cose che sono andate bene:
+*La comunicazione tra i membri del team e le decisioni prese si sono rivelate per la maggior parte corrette
+*Durante questo secondo sprint i membri del team avevano una conoscenza maggiore dello stack tecnologico utilizzato, di conseguenza la velocity è stata maggiore rispetto a quella del primo sprint e lo è stata più di quanto ci aspettavamo
+Cose che sono andate male:
+*L’implementazione dei casi di test ha richiesto molto più tempo del previsto, questo a causa di alcuni problemi con le mocking functions di jest utilizzate per eseguire il mock dei metodi di mongoose e al numero dei casi di test necessari per la nostra applicazione
 
 ## Sezione finale
 
 ### Diagramma infrastrutturale del deploy finale
+Il client può comunicare con il server effettuando delle richieste HTTP ( come GET, POST, DELETE) alle API da noi sviluppate.
+Le API, utilizzando NodeJs e librerie come ExpressJS e Mongoose, comunicano con il database (MongoDB), elaborano una risposta in formato JSON e la inviano alla UI. Quest'ultima invierà al client una pagina HTML.
 
 ### CI/CD
+All'interno della repository Github abbiamo utilizzato una Github Action per fare in modo che ad ogni evento di "Push" all'interno del branch principale vengano eseguiti i test necessari a garantire l'affidabilità alla nostra Web App.
+Utilizzare CI e CD ci ha quindi permesso di rilasciare con frequenza un prodotto parziale ma allo stesso tempo funzionale. Per la fase di deploy è stata utilizzata la piattaforma Heroku.
 
 ### Stack tecnologico utilizzato
+Per l’implementazione del back-end abbiamo utilizzato NodeJS e il linguaggio JavaScript, abbiamo utilizzato il modulo “express” di NodeJS per implementare le API e il modulo “jsonwebtoken” per creare un token di login per l’utente. Abbiamo poi utilizzato il modulo “express-validator” per verificare la validità delle informazioni inserite dall’utente.
+Abbiamo utilizzato il database non relazionale MongoDB e il modulo “mongoose” per comunicare con il database da NodeJS.
+Per il testing delle API abbiamo utilizzato Jest e il modulo “supertest” per effettuare i test senza dover avviare l’applicazione. Invece di effettuare le operazioni relative al testing direttamente sul database abbiamo utilizzato le mock functions di Jest per simulare l’esecuzione dei metodi di mongoose.
+Per il front-end abbiamo utilizzato HTML, CSS e Bootstrap per la struttura e l’aspetto della pagina, abbiamo utilizzato JavaScript e jQuery per la manipolazione del DOM e l’implementazione degli aspetti dinamici della pagina.
+Per il deploy abbiamo utilizzato la piattaforma Heroku e le GitHub Actions in modo da effettuare il testing e il deploy in automatico ad ogni push nel branch main.
 
 ### Conclusioni
+In conclusione durante questi due sprint siamo riusciti a implementare molte delle user stories previste dal nostro progetto, l’obiettivo iniziale dell’applicazione MyTeacher era quello di mettere in comunicazione degli studenti in cerca di professori per le ripetizioni e i professori stessi. Dopo questi due sprint l’applicazione permette già a studenti e professori di registrarsi ed effettuare il login, permette inoltre agli studenti di prenotare delle lezioni con i professori per una materia e un argomento da loro scelti tra quelli offerti dal professore e di pagare la lezione. Crediamo quindi che l’applicazione offra già dei servizi sufficienti rispetto a quelli che erano gli obiettivi prefissati all’inizio del progetto, nonostante questo ci sono ancora vari miglioramenti che possono essere implementati seguendo le user stories con priorità minore che non siamo riusciti a implementare in questi due sprint.
