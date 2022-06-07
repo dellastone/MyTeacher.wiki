@@ -103,6 +103,7 @@ Tutti i test previsti a inizio sprint sono stati disegnati ed implementati, inol
 ### Product Backlog Refinement
 Durante questo sprint ci siamo resi conto di alcune funzioni mancanti all’interno dell’applicazione che potrebbero essere utili nel caso in cui un utente voglia cancellare la prenotazione di una lezione o nel caso in cui un professore voglia rimuovere una lezione una volta che essa è già stata prenotata, infatti è necessario che venga effettuato un rimborso nel caso in cui vi sia una rimozione di una lezione da parte di uno dei due utenti coinvolti.
 Inoltre abbiamo pensato che un utente possa anche voler cancellare il proprio account MyTeacher.
+
 Abbiamo quindi aggiunto le seguenti user stories:
 * Come studente voglio poter ricevere un rimborso nel caso in cui il professore decida di cancellare una lezione che avevo prenotato o nel caso in cui io abbia cancellato una prenotazione entro un determinato periodo.
 * Come utente voglio poter cancellare il mio account nel caso in cui io non abbia più intenzione di utilizzare il servizio MyTeacher, in questo modo tutti i miei dati verranno rimossi dall’applicazione.
