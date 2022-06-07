@@ -121,10 +121,12 @@ Cose che sono andate male:
 ### Diagramma infrastrutturale del deploy finale
 Il client può comunicare con il server effettuando delle richieste HTTP ( come GET, POST, DELETE) alle API da noi sviluppate.
 Le API, utilizzando NodeJs e librerie come ExpressJS e Mongoose, comunicano con il database (MongoDB), elaborano una risposta in formato JSON e la inviano alla UI. Quest'ultima invierà al client una pagina HTML.
+![](https://github.com/dellastone/MyTeacher/blob/main/wiki_images/Blankdiagram.jpeg)
 
 ### CI/CD
 All'interno della repository Github abbiamo utilizzato una Github Action per fare in modo che ad ogni evento di "Push" all'interno del branch principale vengano eseguiti i test necessari a garantire l'affidabilità alla nostra Web App.
-Utilizzare CI e CD ci ha quindi permesso di rilasciare con frequenza un prodotto parziale ma allo stesso tempo funzionale. Per la fase di deploy è stata utilizzata la piattaforma Heroku.
+Utilizzare CI e CD ci ha quindi permesso di rilasciare con frequenza un prodotto parziale ma allo stesso tempo funzionale. Per quanto riguarda la fase di deploy abbiamo riscontrato alcuni problemi utilizzando la Github action fornitaci durante le lezioni per questo motivo abbiamo utilizzato un tool presente sul sito di Heroku che permette di collegare la repository con Heroku e fare in modo che ad ogni push sul branch main venga effettuato il deploy automaticamente una volta passati i test.
+
 
 ### Stack tecnologico utilizzato
 Per l’implementazione del back-end abbiamo utilizzato NodeJS e il linguaggio JavaScript, abbiamo utilizzato il modulo “express” di NodeJS per implementare le API e il modulo “jsonwebtoken” per creare un token di login per l’utente. Abbiamo poi utilizzato il modulo “express-validator” per verificare la validità delle informazioni inserite dall’utente.
